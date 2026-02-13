@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1>Alternance — Chargée d’études actuarielles</h1>
+<p class="subtitle">Groupama Gan Vie • Prévoyance (ITT & Décès)</p>
+
+<div class="card">
+  <h2>Projet principal : Projection des arrêts de travail</h2>
+  <ul>
+    <li>Prévision du <b>nombre de sinistres</b> attendus (ITT & Décès).</li>
+    <li>Analyse de <b>tendance</b> et <b>saisonnalité</b>.</li>
+    <li>Comparaison de modèles : <b>Naïf</b> vs <b>SARIMA</b>.</li>
+    <li>Backtesting et sélection du meilleur modèle.</li>
+    <li>Création d’un dashboard interactif sous Streamlit.</li>
+  </ul>
+
+  <a class="btn" target="_blank"
+     href="https://arrets-travail-app-nr9lpkzmz2j72trwhfwknt.streamlit.app/">
+     Voir l’application ↗
+  </a>
+</div>
+
+<div class="card">
+  <h2>Compétences mobilisées</h2>
+
+  <h3>Data & Traitement</h3>
+  <div class="badges">
+    <span class="badge">SAS</span>
+    <span class="badge">SQL</span>
+    <span class="badge">Extraction & Agrégation</span>
+    <span class="badge">Indicateurs</span>
+  </div>
+
+  <h3 style="margin-top:15px;">Modélisation</h3>
+  <div class="badges">
+    <span class="badge">Séries temporelles</span>
+    <span class="badge">SARIMA</span>
+    <span class="badge">Modèle Naïf</span>
+    <span class="badge">Backtesting</span>
+  </div>
+
+  <h3 style="margin-top:15px;">Restitution</h3>
+  <div class="badges">
+    <span class="badge">Streamlit</span>
+    <span class="badge">Dashboard</span>
+    <span class="badge">Aide à la décision</span>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Impact métier</h2>
+  <p>
+    Les projections permettent au service prestations d’anticiper les périodes de forte activité,
+    d’adapter l’organisation interne et d’améliorer la gestion opérationnelle.
+  </p>
+</div>
+
+{% endblock %}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio - Faridath LAWANI</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-left">
+    <a class="brand" href="/">Faridath LAWANI</a>
+    <span class="tag">Actuariat • Data • Prévoyance</span>
+  </div>
+
+  <div class="nav-right">
+    <a class="navlink" href="/parcours">Parcours</a>
+    <a class="navlink" href="/competences">Compétences</a>
+    <a class="navlink" href="/alternance">Alternance</a>
+    <a class="navlink" href="/projects">Projets</a>
+    <a class="navlink" href="/contact">Contact</a>
+    <a class="btn btn-ghost" href="/static/files/CV_Faridath_Lawani.pdf" target="_blank">
+    Télécharger CV
+  </a>
+
+    <button id="themeToggle" class="iconbtn">☾</button>
+  </div>
+</nav>
+
+<main class="container">
+  {% block content %}{% endblock %}
+</main>
+
+<script>
+const key = "theme";
+if (localStorage.getItem(key) === "dark") {
+  document.documentElement.classList.add("dark");
+}
+
+document.getElementById("themeToggle").addEventListener("click", () => {
+  document.documentElement.classList.toggle("dark");
+  localStorage.setItem(key,
+    document.documentElement.classList.contains("dark") ? "dark" : "light"
+  );
+});
+</script>
+
+</body>
+</html>

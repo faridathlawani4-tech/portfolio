@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1>Projets</h1>
+<p>Projets académiques et professionnels en actuariat et data.</p>
+
+<!-- Projet principal -->
+<div class="card">
+  <h2>📈 Projection des sinistres — Arrêts de travail</h2>
+  <p>
+    Application Streamlit permettant de prévoir le nombre de sinistres
+    en prévoyance (ITT & Décès), analyser la saisonnalité et comparer
+    un modèle Naïf avec un modèle SARIMA.
+  </p>
+
+  <div class="badges">
+  <span class="badge badge-blue">SAS</span>
+  <span class="badge badge-blue">SQL</span>
+  <span class="badge badge-blue">SARIMA</span>
+  <span class="badge badge-slate">Backtesting</span>
+  <span class="badge badge-green">Dashboard</span>
+</div>
+
+
+
+  <div style="margin-top:14px;">
+    <a class="btn" target="_blank"
+       href="https://arrets-travail-app-nr9lpkzmz2j72trwhfwknt.streamlit.app/">
+       Voir l’application ↗
+    </a>
+  </div>
+</div>
+
+<!-- Projet MRH -->
+<div class="card">
+  <h2>🧾 Provisionnement MRH — Chain Ladder & Bootstrap (en cours)</h2>
+  <p>
+    Projet académique réalisé sous SAS & Excel.
+    Estimation des réserves via la méthode Chain Ladder
+    et approche stochastique Bootstrap Chain Ladder.
+  </p>
+
+  <div class="badges">
+  <span class="badge badge-blue">Provisionnement</span>
+  <span class="badge badge-slate">Chain Ladder</span>
+  <span class="badge badge-green">Bootstrap</span>
+  <span class="badge badge-green">Excel</span>
+  <span class="badge badge-slate">SAS</span>
+</div>
+
+
+  <p style="margin-top:10px; opacity:0.7;">
+    Rapport et site à venir.
+  </p>
+</div>
+
+<!-- Projet CRR -->
+<div class="card">
+  <h2>💹 Modélisation financière — Modèle binomial CRR</h2>
+  <p>
+    Valorisation d’options européennes via arbre binomial.
+    Simulation et analyse de sensibilité des paramètres.
+  </p>
+
+  <div class="badges">
+  <span class="badge badge-blue">Finance quantitative</span>
+  <span class="badge badge-slate">CRR</span>
+  <span class="badge badge-green">Simulation</span>
+  <span class="badge badge-slate">R</span>
+</div>
+
+
+
+{% endblock %}

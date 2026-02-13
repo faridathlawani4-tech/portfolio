@@ -1,0 +1,331 @@
+/* ===============================
+   VARIABLES COULEURS
+=================================*/
+
+:root{
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: rgba(15,23,42,.70);
+  --border: rgba(15,23,42,.10);
+  --shadow: 0 10px 30px rgba(2,6,23,.08);
+
+  --nav: rgba(255,255,255,.75);
+  --nav-border: rgba(15,23,42,.10);
+
+  /* Accent premium */
+  --accent: #2563eb;
+  --accent2: #7c3aed;
+  --accent-soft: rgba(37,99,235,.12);
+}
+
+/* ===== MODE SOMBRE ===== */
+
+:root.dark{
+  --bg: #0b1220;
+  --card: rgba(255,255,255,.06);
+  --text: #e5e7eb;
+  --muted: rgba(229,231,235,.70);
+  --border: rgba(255,255,255,.12);
+  --shadow: 0 10px 30px rgba(0,0,0,.35);
+
+  --nav: rgba(11,18,32,.70);
+  --nav-border: rgba(255,255,255,.10);
+
+  --accent: #60a5fa;
+  --accent2: #a78bfa;
+  --accent-soft: rgba(96,165,250,.14);
+}
+
+/* ===============================
+   GLOBAL
+=================================*/
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  color: var(--text);
+  background:
+    radial-gradient(900px 500px at 10% -10%, var(--accent-soft), transparent 60%),
+    radial-gradient(800px 420px at 90% 0%, rgba(124,58,237,.10), transparent 55%),
+    var(--bg);
+}
+
+/* ===============================
+   CONTAINER
+=================================*/
+
+.container{
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 50px 20px;
+}
+
+/* ===============================
+   NAVBAR
+=================================*/
+
+.nav{
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding: 14px 20px;
+  margin: 15px;
+  border-radius: 18px;
+  border: 1px solid var(--nav-border);
+  background: var(--nav);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow);
+}
+
+.brand{
+  text-decoration:none;
+  font-weight:800;
+  font-size:16px;
+  color: var(--text);
+}
+
+.tag{
+  font-size:12px;
+  color: var(--muted);
+  margin-left:10px;
+  padding:5px 10px;
+  border-radius:999px;
+  border:1px solid var(--border);
+}
+
+.nav-right{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.navlink{
+  text-decoration:none;
+  color: var(--muted);
+  padding:8px 12px;
+  border-radius:12px;
+}
+
+.navlink:hover{
+  color: var(--text);
+  background: rgba(255,255,255,.06);
+}
+
+.iconbtn{
+  width:40px;
+  height:40px;
+  border-radius:12px;
+  border:1px solid var(--border);
+  background: rgba(255,255,255,.08);
+  cursor:pointer;
+  color: var(--text);
+}
+
+/* ===============================
+   TITRES
+=================================*/
+
+h1{
+  font-size:36px;
+  margin-bottom:10px;
+}
+
+h2{
+  margin-top:0;
+}
+
+.subtitle{
+  color: var(--muted);
+  margin-bottom:25px;
+}
+
+/* ===============================
+   CARDS
+=================================*/
+
+.card{
+  background: var(--card);
+  border:1px solid var(--border);
+  border-radius:20px;
+  padding:25px;
+  margin-top:20px;
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow:hidden;
+}
+
+/* petite barre premium en haut */
+.card::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:4px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+}
+
+/* ===============================
+   BADGES
+=================================*/
+
+.badges{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:10px;
+}
+
+.badge{
+  padding:7px 12px;
+  border-radius:999px;
+  font-size:13px;
+  border:1px solid var(--border);
+  background: rgba(255,255,255,.08);
+}
+
+/* ===============================
+   BOUTONS
+=================================*/
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:10px 16px;
+  border-radius:14px;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color:white;
+  text-decoration:none;
+  border:none;
+  box-shadow: var(--shadow);
+  transition:0.2s ease;
+}
+
+.btn:hover{
+  transform: translateY(-2px);
+  opacity:0.95;
+}
+
+.btn-ghost{
+  background:transparent !important;
+  color: var(--text) !important;
+  border:1px solid var(--border) !important;
+  box-shadow:none !important;
+}
+
+.btn-ghost:hover{
+  background: rgba(37,99,235,.08) !important;
+}
+
+/* ===============================
+   TEXT
+=================================*/
+
+p{
+  line-height:1.6;
+  color: var(--muted);
+}
+
+/* ===============================
+   BADGES COLORES (logiciels)
+=================================*/
+
+.badge--sas{ background: rgba(59,130,246,.18); border-color: rgba(59,130,246,.35); }
+.badge--sql{ background: rgba(16,185,129,.18); border-color: rgba(16,185,129,.35); }
+.badge--python{ background: rgba(245,158,11,.20); border-color: rgba(245,158,11,.40); }
+.badge--r{ background: rgba(99,102,241,.18); border-color: rgba(99,102,241,.35); }
+.badge--excel{ background: rgba(34,197,94,.18); border-color: rgba(34,197,94,.35); }
+.badge--powerbi{ background: rgba(234,179,8,.20); border-color: rgba(234,179,8,.40); }
+.badge--streamlit{ background: rgba(239,68,68,.18); border-color: rgba(239,68,68,.35); }
+.badge--stata{ background: rgba(148,163,184,.22); border-color: rgba(148,163,184,.40); }
+
+/* ===============================
+   BADGES COLORES (matières / concepts)
+=================================*/
+
+.badge--ts{ background: rgba(147,51,234,.16); border-color: rgba(147,51,234,.35); }          /* séries temporelles */
+.badge--sarima{ background: rgba(168,85,247,.16); border-color: rgba(168,85,247,.35); }
+.badge--provision{ background: rgba(14,165,233,.16); border-color: rgba(14,165,233,.35); }
+.badge--cl{ background: rgba(59,130,246,.14); border-color: rgba(59,130,246,.30); }         /* chain ladder */
+.badge--bootstrap{ background: rgba(34,197,94,.14); border-color: rgba(34,197,94,.30); }
+.badge--risk{ background: rgba(244,63,94,.14); border-color: rgba(244,63,94,.30); }          /* risque */
+.badge--actuariat{ background: rgba(30,64,175,.14); border-color: rgba(30,64,175,.30); }
+
+/* Mode sombre : un peu plus visible */
+:root.dark .badge--sas,
+:root.dark .badge--sql,
+:root.dark .badge--python,
+:root.dark .badge--r,
+:root.dark .badge--excel,
+:root.dark .badge--powerbi,
+:root.dark .badge--streamlit,
+:root.dark .badge--stata,
+:root.dark .badge--ts,
+:root.dark .badge--sarima,
+:root.dark .badge--provision,
+:root.dark .badge--cl,
+:root.dark .badge--bootstrap,
+:root.dark .badge--risk,
+:root.dark .badge--actuariat{
+  background: rgba(255,255,255,.07);
+  border-color: rgba(255,255,255,.18);
+}
+/* ===== PROJET : Projection sinistres ===== */
+.badge--proj-forecast{
+  background: rgba(37,99,235,.18);
+  border-color: rgba(37,99,235,.35);
+}
+
+/* ===== PROJET : MRH Provisionnement ===== */
+.badge--proj-mrh{
+  background: rgba(16,185,129,.18);
+  border-color: rgba(16,185,129,.35);
+}
+
+/* ===== PROJET : Finance CRR ===== */
+.badge--proj-finance{
+  background: rgba(234,179,8,.22);
+  border-color: rgba(234,179,8,.40);
+}
+/* ===============================
+   BADGES STYLE PREMIUM PASTEL
+=================================*/
+
+.badge{
+  padding:8px 16px;
+  border-radius:999px;
+  font-size:15px;
+  font-weight:500;
+  border:2px solid transparent;
+  display:inline-block;
+}
+
+/* 🔵 Bleu pastel */
+.badge-blue{
+  background: rgba(59,130,246,0.18);
+  border-color: rgba(59,130,246,0.45);
+  color: #1e3a8a;
+}
+
+/* 🟢 Vert pastel */
+.badge-green{
+  background: rgba(34,197,94,0.18);
+  border-color: rgba(34,197,94,0.45);
+  color: #166534;
+}
+
+/* 🔷 Bleu-gris pastel */
+.badge-slate{
+  background: rgba(148,163,184,0.20);
+  border-color: rgba(148,163,184,0.45);
+  color: #334155;
+}

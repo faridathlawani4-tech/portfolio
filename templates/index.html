@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="card">
+  <h1>Data • Statistiques • Actuariat</h1>
+  <p>
+    Étudiante en Master 1 Actuariat (ENSAR, Niort) — en alternance chez Groupama Gan Vie.
+    Je travaille sur la projection du nombre de sinistres (Prévoyance : ITT & Décès) pour aider
+    le service prestations à s’organiser (charge, pics d’activité).
+  </p>
+
+  <div class="badges">
+    <span class="badge badge--sas">SAS</span>
+    <span class="badge badge--sql">SQL</span>
+    <span class="badge badge--streamlit">Streamlit</span>
+    <span class="badge badge--ts">Séries temporelles</span>
+    <span class="badge badge--sarima">SARIMA</span>
+
+  </div>
+
+  <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+    <a class="btn" href="/alternance">Voir mes missions</a>
+    <a class="btn btn-ghost" href="/projects">Voir mes projets</a>
+    <a class="btn" target="_blank" rel="noopener"
+       href="https://arrets-travail-app-nr9lpkzmz2j72trwhfwknt.streamlit.app/">
+      App Streamlit : Projection sinistres ↗
+    </a>
+    <a class="btn btn-ghost" href="/static/files/CV_Faridath_Lawani.pdf" target="_blank" rel="noopener">
+      Télécharger CV
+    </a>
+  </div>
+</section>
+
+<div class="card">
+  <h2>Stack & Outils</h2>
+  <div class="badges">
+    <span class="badge">SAS</span>
+    <span class="badge">SQL</span>
+    <span class="badge">Excel</span>
+    <span class="badge">Python</span>
+    <span class="badge">R</span>
+    <span class="badge">Power BI</span>
+  </div>
+  <p style="margin-top:10px;">
+    Entreprise : SAS & SQL • École : SAS & Excel • Restitution : Streamlit
+  </p>
+</div>
+
+{% endblock %}
